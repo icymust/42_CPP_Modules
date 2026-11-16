@@ -1,3 +1,5 @@
 *.o
 **/bureaucrut
 *_shrubbery
+bureaucrut
+*/bureaucrut
