@@ -17,10 +17,11 @@ protected:
 	virtual void executeAction() const = 0;
 public:
 	AForm();
-	AForm(const std::string name, const int gradeToSign, const int gradeToExecute);
 	AForm(const AForm &other);
 	AForm &operator=(const AForm &other);
 	virtual ~AForm();
+
+	AForm(const std::string name, const int gradeToSign, const int gradeToExecute);
 
 	void beSigned(const Bureaucrat &bureaucrat);
 
@@ -29,17 +30,20 @@ public:
 	int getGradeToSign() const;
 	int getGradeToExecute() const;
 
-	class GradeTooHighException : public std::exception {
+	class GradeTooHighException : public std::exception
+	{
 	public:
 		virtual const char* what() const throw();
 	};
 
-	class GradeTooLowException : public std::exception {
+	class GradeTooLowException : public std::exception
+	{
 	public:
 		virtual const char* what() const throw();
 	};
 
-	class NotSignedException : public std::exception {
+	class NotSignedException : public std::exception
+	{
 	public:
 		virtual const char* what() const throw();
 	};

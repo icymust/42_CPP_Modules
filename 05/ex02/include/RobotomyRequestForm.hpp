@@ -10,10 +10,11 @@ protected:
 	virtual void executeAction() const;
 public:
 	RobotomyRequestForm();
-	explicit RobotomyRequestForm(const std::string& target);
 	RobotomyRequestForm(const RobotomyRequestForm& other);
 	RobotomyRequestForm& operator=(const RobotomyRequestForm& other);
 	virtual ~RobotomyRequestForm();
+
+	explicit RobotomyRequestForm(const std::string& target);
 };
 
 #endif

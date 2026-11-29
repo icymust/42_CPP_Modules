@@ -13,10 +13,11 @@ private:
 	int _grade;
 public:
 	Bureaucrat();
-	Bureaucrat(std::string name, int grade);
 	Bureaucrat(const Bureaucrat& ob);
 	Bureaucrat& operator=(const Bureaucrat& ob);
 	~Bureaucrat();
+
+	Bureaucrat(std::string name, int grade);
 
 	const std::string& getName() const;
 	int getGrade() const;
@@ -24,12 +25,14 @@ public:
 	void upGrade();
 	void downGrade();
 
-	class GradeTooHighException : public std::exception {
+	class GradeTooHighException : public std::exception
+	{
 	public:
 		virtual const char* what() const throw();
 	};
 
-	class GradeTooLowException : public std::exception {
+	class GradeTooLowException : public std::exception
+	{
 	public:
 		virtual const char* what() const throw();
 	};

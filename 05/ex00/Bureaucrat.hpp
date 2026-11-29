@@ -11,9 +11,11 @@ private:
 	int _grade;
 public:
 	Bureaucrat();
-	Bureaucrat(std::string name, int grade);
 	Bureaucrat(const Bureaucrat& ob);
 	Bureaucrat& operator=(const Bureaucrat& ob);
+	~Bureaucrat();
+
+	Bureaucrat(std::string name, int grade);
 
 	const std::string& getName() const;
 	int getGrade() const;
@@ -33,7 +35,6 @@ public:
 		virtual const char* what() const throw();
 	};
 
-	~Bureaucrat();
 };
 
 std::ostream& operator<<(std::ostream& os, const Bureaucrat& ob);

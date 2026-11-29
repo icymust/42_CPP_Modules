@@ -10,10 +10,11 @@ protected:
 	virtual void executeAction() const;
 public:
 	PresidentialPardonForm();
-	explicit PresidentialPardonForm(const std::string& target);
 	PresidentialPardonForm(const PresidentialPardonForm& other);
 	PresidentialPardonForm& operator=(const PresidentialPardonForm& other);
 	virtual ~PresidentialPardonForm();
+
+	explicit PresidentialPardonForm(const std::string& target);
 };
 
 #endif

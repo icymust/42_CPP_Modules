@@ -15,10 +15,11 @@ private:
 	const int _gradeToExecute;
 public:
 	Form();
-	Form(const std::string name, const int gradeToSign, const int gradeToExecute);
 	Form(const Form &other);
 	Form &operator=(const Form &other);
 	~Form();
+
+	Form(const std::string name, const int gradeToSign, const int gradeToExecute);
 
 	void beSigned(const Bureaucrat &bureaucrat);
 
