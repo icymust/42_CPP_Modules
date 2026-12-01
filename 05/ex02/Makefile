@@ -1,6 +1,6 @@
 NAME = bureaucrat
 CXX = c++
-CXXFLAGS = -Wall -Wextra -Werror -std=c++98 -Iinclude
+CXXFLAGS = -Wall -Wextra -Werror -std=c++98
 
 SRCS = src/Bureaucrat.cpp src/main.cpp src/AForm.cpp src/ShrubberyCreationForm.cpp \
        src/RobotomyRequestForm.cpp src/PresidentialPardonForm.cpp
